@@ -60,7 +60,7 @@ Response:
 </response>
 ```
 
-**EP Submit:** 72.167.4.179/taulia\_android\_app/index.php?qry=ep\_submit&inv\_id=00000000000000000002&ep\_date=2012-10-10
+**EP Submit:** http://72.167.4.179/taulia\_android\_app/index.php?qry=ep\_submit&inv\_id=00000000000000000002&ep\_date=2012-10-10
 
 Response:
 ```
